@@ -1,104 +1,120 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=José%20Guilherme&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Backend%20·%20Ciência%20da%20Computação%20UFT&descSize=18&descAlignY=58&animation=fadeIn" alt="José Guilherme" />
+
 <div align="center">
 
-# Olá, eu sou José Guilherme 👋
+<a href="https://joseguifs.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=APIs+REST+com+C%23+%2F+.NET+e+Django;Modelagem+de+bancos+de+dados;Arquitetura+de+software+%26+cloud;Explorando+Intelig%C3%AAncia+Artificial" alt="Typing SVG" />
+</a>
 
-### Desenvolvedor Backend · Ciência da Computação na UFT
+<br/>
 
-Construindo APIs, microsserviços e aplicações web com foco em código limpo, organização e boas práticas.
-
+[![Portfólio](https://img.shields.io/badge/Portfólio-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joseguifs.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseguifs/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joseguilhermeagente007@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joseguifs)
+![Visitas](https://komarev.com/ghpvc/?username=joseguifs&style=for-the-badge&color=1a1b27&label=VISITAS)
 
 </div>
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou **José Guilherme Ferreira Sobrinho**, tenho 21 anos e curso Ciência da Computação na Universidade Federal do Tocantins (**UFT**).
+```csharp
+var jose = new Developer
+{
+    Nome        = "José Guilherme Ferreira Sobrinho",
+    Idade       = 21,
+    Formacao    = "Ciência da Computação · UFT",
+    Foco        = new[] { "Backend", "APIs REST", "Banco de Dados" },
+    Stack       = new[] { "C# / .NET 8+", "Python / Django" },
+    Explorando  = new[] { "Cloud", "Arquitetura de Software", "IA" },
+    DisponivelPara = "Estágios, colaborações e projetos open source"
+};
+```
 
-Tenho foco em desenvolvimento backend, especialmente na criação de **APIs REST**, modelagem de bancos de dados e construção de aplicações web. Gosto de entender como as tecnologias funcionam por trás das abstrações e estou sempre buscando evoluir em arquitetura de software, computação em nuvem e inteligência artificial.
+Gosto de entender como as tecnologias funcionam **por trás das abstrações** e de escrever código limpo, organizado e bem estruturado. Hoje meu foco é construir **APIs REST**, modelar bancos de dados e evoluir em arquitetura de software.
 
-- 🎓 Graduando em Ciência da Computação na UFT
-- 💻 Foco em desenvolvimento backend com **C#/.NET 8+** e **Python/Django**
-- 🗄️ Experiência com bancos de dados relacionais e modelagem de dados
-- ☁️ Interesse em cloud, arquitetura de software e IA
-- 🚀 Sempre desenvolvendo novos projetos e aprimorando minhas habilidades
-
----
-
-## Tecnologias
-
-### Backend
-
-<p align="left">
-  <img alt="C#" title="C#" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-  &nbsp;
-  <img alt=".NET" title=".NET" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
-  &nbsp;
-  <img alt="Python" title="Python" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  &nbsp;
-  <img alt="Django" title="Django" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" />
-  &nbsp;
-  <img alt="Django REST Framework" title="Django REST Framework" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original.svg" />
-</p>
-
-### Frontend
-
-<p align="left">
-  <img alt="HTML" title="HTML" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  &nbsp;
-  <img alt="CSS" title="CSS" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  &nbsp;
-  <img alt="JavaScript" title="JavaScript" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  &nbsp;
-  <img alt="TypeScript" title="TypeScript" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  &nbsp;
-  <img alt="React" title="React" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  &nbsp;
-  <img alt="Bootstrap" title="Bootstrap" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />
-</p>
-
-### Bancos de dados
-
-<p align="left">
-  <img alt="MySQL" title="MySQL" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-  &nbsp;
-  <img alt="MariaDB" title="MariaDB" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" />
-  &nbsp;
-  <img alt="Microsoft SQL Server" title="Microsoft SQL Server" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
-</p>
-
-### Ferramentas e infraestrutura
-
-<p align="left">
-  <img alt="Git" title="Git" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  &nbsp;
-  <img alt="GitHub" title="GitHub" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-  &nbsp;
-  <img alt="Docker" title="Docker" width="42px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-  &nbsp;
-  <img alt="AWS" title="Amazon Web Services" width="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
-</p>
+- 🔭 Atualmente trabalhando no **[ObraCircular](https://github.com/joseguifs/obraCircular)**, um marketplace para a construção civil
+- 🧠 Estudando **Machine Learning** (aprendizado supervisionado e clustering) na disciplina de IA
+- 🌱 Aprofundando em **cloud (AWS)**, Docker e boas práticas de arquitetura
 
 ---
 
-## Estatísticas do GitHub
+## 🛠️ Stack
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=joseguifs&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de José Guilherme" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=joseguifs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais utilizadas por José Guilherme" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,py,django,php&theme=dark" alt="Backend" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap&theme=dark" alt="Frontend" />
+
+**Banco de dados**
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+<br/>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+
+**Ferramentas & Infra**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vscode&theme=dark" alt="Ferramentas" />
+
+</div>
+
+---
+
+## 🚀 Projetos em destaque
+
+<div align="center">
+
+<a href="https://github.com/joseguifs/obraCircular">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joseguifs&repo=obraCircular&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="ObraCircular" />
+</a>
+<a href="https://github.com/joseguifs/streaming_project">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joseguifs&repo=streaming_project&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Streaming Project" />
+</a>
+<a href="https://github.com/joseguifs/flix_api">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joseguifs&repo=flix_api&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Flix API" />
+</a>
+<a href="https://github.com/joseguifs/apiCatalogo">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joseguifs&repo=apiCatalogo&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="API Catálogo" />
+</a>
+<a href="https://github.com/joseguifs/Aprendizado_Supervisionado">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joseguifs&repo=Aprendizado_Supervisionado&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Aprendizado Supervisionado" />
+</a>
+<a href="https://github.com/joseguifs/clustering_IA">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=joseguifs&repo=clustering_IA&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Clustering IA" />
+</a>
+
+</div>
+
+---
+
+## 📊 Estatísticas
+
+<div align="center">
+
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=joseguifs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&locale=pt-br&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=joseguifs&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&langs_count=8&locale=pt-br" alt="Linguagens mais usadas" />
+
+<img src="https://streak-stats.demolab.com/?user=joseguifs&theme=tokyonight&hide_border=true&background=1a1b27&locale=pt_BR" alt="GitHub Streak" />
+
 </div>
 
 ---
 
 <div align="center">
 
-### Vamos conversar?
+### 🤝 Vamos conversar?
 
 Estou aberto a conexões, colaboração em projetos e oportunidades para aprender e contribuir.
 
-[LinkedIn](https://www.linkedin.com/in/joseguifs/) · [E-mail](mailto:joseguilhermeagente007@gmail.com) · [GitHub](https://github.com/joseguifs)
+**[Portfólio](https://joseguifs.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/joseguifs/)** · **[E-mail](mailto:joseguilhermeagente007@gmail.com)**
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=120&section=footer" alt="" />

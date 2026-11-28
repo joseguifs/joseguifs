@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://joseguifs.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=APIs+REST+com+C%23+%2F+.NET+e+Django;Modelagem+de+bancos+de+dados;Arquitetura+de+software+%26+cloud;Explorando+Intelig%C3%AAncia+Artificial" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=APIs+REST+com+C%23+%2F+.NET+e+Django;Modelagem+de+bancos+de+dados;System+Design+%26+Cloud;Explorando+Intelig%C3%AAncia+Artificial" alt="Typing SVG" />
 </a>
 
 <br/>
